@@ -53,7 +53,7 @@ export default function HomePage() {
           {/* Left Hero Details */}
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-terracotta/10 text-brand-terracotta text-xs font-bold uppercase tracking-widest rounded-full">
-              <Sparkles className="w-4 h-4 fill-current" /> Aura Art Studio
+              <Sparkles className="w-4 h-4 fill-current" /> Arshiv Art Gallery
             </div>
             
             <h1 className="text-4xl sm:text-6xl font-serif font-bold text-brand-charcoal dark:text-white leading-tight tracking-tight">
@@ -61,7 +61,7 @@ export default function HomePage() {
             </h1>
             
             <p className="text-sm sm:text-base text-brand-charcoal/70 dark:text-brand-charcoal-light/75 leading-relaxed max-w-xl">
-              Discover classical drawing principles, master fluid washes in watercolors, and design an admission portfolio under the guidance of fine art educator <strong>Ananya Sen</strong>.
+              Discover classical drawing principles, master fluid washes in watercolors, and design an admission portfolio under the guidance of fine art educator <strong>Rachna Rathi</strong>.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-2">
@@ -101,8 +101,8 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-brand-sage/5 rounded-3xl transform -rotate-3 pointer-events-none" />
             <div className="relative border-8 border-white dark:border-brand-paper-dark rounded-3xl overflow-hidden aspect-[4/5] w-full max-w-sm shadow-2xl bg-brand-paper">
               <img
-                src="/images/gallery/watercolor_landscape.jpg"
-                alt="Aura Studio Art"
+                src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=800"
+                alt="Arshiv Art Gallery"
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-4 left-4 bg-brand-charcoal/80 backdrop-blur-sm px-4 py-2 rounded-xl text-white text-[10px] font-bold uppercase tracking-widest flex items-center gap-1.5 shadow-sm">

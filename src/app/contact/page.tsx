@@ -56,7 +56,7 @@ export default function ContactPage() {
                 <div>
                   <span className="font-bold text-brand-charcoal dark:text-white block">Studio Location</span>
                   <span className="text-brand-charcoal/70 dark:text-brand-charcoal-light/75 leading-relaxed block mt-0.5">
-                    Aura Art Studio, Ballygunge Main Road, South Kolkata, West Bengal, India - 700019
+                    Arshiv Art Gallery, Ballygunge Main Road, South Kolkata, West Bengal, India - 700019
                   </span>
                 </div>
               </div>
@@ -67,8 +67,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <span className="font-bold text-brand-charcoal dark:text-white block">Email Enquiries</span>
-                  <a href="mailto:info@auraartstudio.com" className="text-brand-terracotta hover:underline block mt-0.5">
-                    info@auraartstudio.com
+                  <a href="mailto:info@arshivartgallery.com" className="text-brand-terracotta hover:underline block mt-0.5">
+                    info@arshivartgallery.com
                   </a>
                 </div>
               </div>
@@ -146,7 +146,7 @@ export default function ContactPage() {
               <CheckCircle2 className="w-12 h-12 text-brand-sage mx-auto" />
               <h4 className="font-serif text-lg font-bold">Message Submitted!</h4>
               <p className="text-xs leading-relaxed">
-                Thank you for contacting Aura Studio. Ananya or one of our admissions advisors will email you back within 12 business hours.
+                Thank you for contacting Arshiv Art Gallery. Rachna or one of our admissions advisors will email you back within 12 business hours.
               </p>
             </div>
           ) : (

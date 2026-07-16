@@ -38,10 +38,10 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white">
-                  Aura
+                  Arshiv
                 </span>
                 <span className="text-xs block tracking-widest text-brand-sage-light uppercase font-semibold -mt-1">
-                  Art Studio
+                  Art Gallery
                 </span>
               </div>
             </Link>
@@ -107,11 +107,6 @@ export default function Footer() {
               <li>
                 <Link href="/about" className="hover:text-brand-terracotta transition-colors">
                   Artistic Journey
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog" className="hover:text-brand-terracotta transition-colors">
-                  Tips & Tutorials
                 </Link>
               </li>
               <li>

@@ -20,20 +20,20 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Aura Art Studio | Premium Fine Art Classes & Portfolio Development",
-  description: "Discover your creative voice at Aura Art Studio. We offer elegant and structured art classes in watercolor, acrylics, oils, charcoal, and sketching for children, teens, and adults. Professional portfolio prep for art school admissions.",
-  keywords: "art classes, watercolor painting, oil painting courses, charcoal drawing, portfolio preparation, Kolkata art studio, online art lessons, adult art classes, kids drawing school",
-  authors: [{ name: "Ananya Sen" }],
+  title: "Arshiv Art Gallery | Premium Fine Art Classes & Portfolio Development",
+  description: "Discover your creative voice at Arshiv Art Gallery. We offer elegant and structured art classes in watercolor, acrylics, oils, charcoal, and sketching for children, teens, and adults. Professional portfolio prep for art school admissions.",
+  keywords: "art classes, watercolor painting, oil painting courses, charcoal drawing, portfolio preparation, Kolkata art gallery, online art lessons, adult art classes, kids drawing school",
+  authors: [{ name: "Rachna Rathi" }],
   openGraph: {
-    title: "Aura Art Studio | Fine Art Classes & Portfolio Development",
+    title: "Arshiv Art Gallery | Fine Art Classes & Portfolio Development",
     description: "Discover your creative voice. Structured, elegant art classes in watercolors, acrylics, oils, charcoal, and sketching for all ages.",
     type: "website",
     locale: "en_US",
-    siteName: "Aura Art Studio",
+    siteName: "Arshiv Art Gallery",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aura Art Studio | Fine Art Classes",
+    title: "Arshiv Art Gallery | Fine Art Classes",
     description: "Elegant and structured art training in watercolor, acrylics, oils, sketching, and charcoal for children, teens, and adults.",
   },
 };

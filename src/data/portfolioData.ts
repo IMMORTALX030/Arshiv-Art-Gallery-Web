@@ -81,11 +81,11 @@ export interface FAQItem {
 }
 
 export const biography = {
-  name: "Ananya Sen",
+  name: "Rachna Rathi",
   role: "Fine Artist & Principal Educator",
   tagline: "Unlocking the unique creative voice inside every student.",
-  bio: "Ananya Sen is an award-winning fine artist with over 15 years of professional painting and teaching experience. A graduate of the prestigious Government College of Art & Craft, Kolkata, Ananya specializes in blending classical techniques with modern expressiveness. Her work has been exhibited in galleries across Mumbai, London, and New York. She founded Aura Art Studio to bring high-quality, structured art education to aspiring artists of all ages, helping them master the rules of art so they can break them beautifully.",
-  journey: "My artistic journey began in childhood, tracing shapes in the sand and painting with water on stones. During my formal training, I fell in love with light, shadow, and the tactile nature of charcoal and oils. Over the years, I realized that my greatest joy came from sharing these breakthroughs with others. Teaching isn't just about showing how to draw a line; it is about teaching a person how to see the world. Aura Art Studio was born from this mission: to make premium art education accessible and transformative.",
+  bio: "Rachna Rathi is an award-winning fine artist with over 15 years of professional painting and teaching experience. A graduate of the prestigious Government College of Art & Craft, Kolkata, Rachna specializes in blending classical techniques with modern expressiveness. Her work has been exhibited in galleries across Mumbai, London, and New York. She founded Arshiv Art Gallery to bring high-quality, structured art education to aspiring artists of all ages, helping them master the rules of art so they can break them beautifully.",
+  journey: "My artistic journey began in childhood, tracing shapes in the sand and painting with water on stones. During my formal training, I fell in love with light, shadow, and the tactile nature of charcoal and oils. Over the years, I realized that my greatest joy came from sharing these breakthroughs with others. Teaching isn't just about showing how to draw a line; it is about teaching a person how to see the world. Arshiv Art Gallery was born from this mission: to make premium art education accessible and transformative.",
   portrait: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop",
   mission: "To foster a nurturing yet rigorous creative space where students can confidently discover, develop, and express their unique artistic identity.",
   vision: "To build a global community of skilled, inspired visual artists who enrich the world through their creative storytelling.",
@@ -109,7 +109,7 @@ export const biography = {
     { year: "2013", title: "MFA Graduation & Solo Debut", description: "Completed MFA in Kolkata and held first solo exhibition, 'Echoes of Calm'." },
     { year: "2015", title: "First Studio & Teaching", description: "Began conducting weekly workshops for kids and adults in Kolkata, developing the 'Visual Seeing' curriculum." },
     { year: "2018", title: "Lalit Kala Akademi Grant", description: "Received prestigious fellowship to study traditional Indian scroll painting techniques." },
-    { year: "2020", title: "Founded Aura Art Studio", description: "Launched Aura Art Studio online to serve international students during the lockdown, teaching 500+ students globally." },
+    { year: "2020", title: "Founded Arshiv Art Gallery", description: "Launched Arshiv Art Gallery online to serve international students during the lockdown, teaching 500+ students globally." },
     { year: "2023", title: "London Exhibition & Studio Expansion", description: "Exhibited oils in London and launched the Professional Portfolio program for design school aspirants." }
   ],
   creativeProcess: [
@@ -121,14 +121,14 @@ export const biography = {
 };
 
 export const galleryItems: GalleryItem[] = [
-  { id: "g1", title: "The Silent Watcher", category: "Charcoal", image: "https://images.unsplash.com/photo-1579783928621-7a13d66a62d1?q=80&w=600", description: "A detailed hyper-realistic charcoal study exploring textures, deep shadows, and emotional depth on toned paper.", medium: "Charcoal & White Chalk on Archival Paper", artist: "Ananya Sen", width: 600, height: 800 },
-  { id: "g2", title: "Monsoon Reflections", category: "Watercolor", image: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=800", description: "An impressionistic study of rainfall on a bustling city street, using fluid washes and wet-on-wet watercolor reflections.", medium: "Watercolor on 300gsm Arches Paper", artist: "Ananya Sen", width: 800, height: 600 },
-  { id: "g3", title: "Crimson Autumn", category: "Acrylic", image: "https://images.unsplash.com/photo-1580136579312-94651dfd596d?q=80&w=600", description: "A textured acrylic painting utilizing palette knife strokes to depict forest leaves during peak autumn transition.", medium: "Acrylic on Canvas", artist: "Ananya Sen", width: 600, height: 600 },
-  { id: "g4", title: "Reverie in Blue", category: "Oil Painting", image: "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?q=80&w=600", description: "A classical oil portrait exploring soft skin tones and dramatic Caravaggian chiaroscuro light distribution.", medium: "Oil on Linen Board", artist: "Ananya Sen", width: 600, height: 800 },
-  { id: "g5", title: "Inner Alignment Mandala", category: "Mandala", image: "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=600", description: "An intricate ink mandala representing balance and spiritual connection, created using fine technical pens.", medium: "Archival Ink on Fine Art Paper", artist: "Ananya Sen", width: 600, height: 600 },
-  { id: "g6", title: "Old Town Gateway", category: "Pencil Sketch", image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=800", description: "A perspective and architectural pencil sketch demonstrating hatching, cross-hatching, and value gradients.", medium: "Graphite Pencils (2B to 8B)", artist: "Ananya Sen", width: 800, height: 600 },
-  { id: "g7", title: "Serenity in Clay", category: "Mixed Media", image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=600", description: "A collaged canvas blending handmade textured paper, acrylic modeling paste, and gold leaf gilding.", medium: "Modeling Paste, Gold Leaf & Acrylic on Canvas", artist: "Ananya Sen", width: 600, height: 600 },
-  { id: "g8", title: "Sunset Waves", category: "Pastels", image: "https://images.unsplash.com/photo-1549887534-1541e9326642?q=80&w=800", description: "A soft pastel seascaping study focusing on the luminous quality of light passing through crashing waves.", medium: "Soft Pastels on Pastelmat", artist: "Ananya Sen", width: 800, height: 600 },
+  { id: "g1", title: "The Silent Watcher", category: "Charcoal", image: "https://images.unsplash.com/photo-1579783928621-7a13d66a62d1?q=80&w=600", description: "A detailed hyper-realistic charcoal study exploring textures, deep shadows, and emotional depth on toned paper.", medium: "Charcoal & White Chalk on Archival Paper", artist: "Rachna Rathi", width: 600, height: 800 },
+  { id: "g2", title: "Monsoon Reflections", category: "Watercolor", image: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=800", description: "An impressionistic study of rainfall on a bustling city street, using fluid washes and wet-on-wet watercolor reflections.", medium: "Watercolor on 300gsm Arches Paper", artist: "Rachna Rathi", width: 800, height: 600 },
+  { id: "g3", title: "Crimson Autumn", category: "Acrylic", image: "https://images.unsplash.com/photo-1580136579312-94651dfd596d?q=80&w=600", description: "A textured acrylic painting utilizing palette knife strokes to depict forest leaves during peak autumn transition.", medium: "Acrylic on Canvas", artist: "Rachna Rathi", width: 600, height: 600 },
+  { id: "g4", title: "Reverie in Blue", category: "Oil Painting", image: "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?q=80&w=600", description: "A classical oil portrait exploring soft skin tones and dramatic Caravaggian chiaroscuro light distribution.", medium: "Oil on Linen Board", artist: "Rachna Rathi", width: 600, height: 800 },
+  { id: "g5", title: "Inner Alignment Mandala", category: "Mandala", image: "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=600", description: "An intricate ink mandala representing balance and spiritual connection, created using fine technical pens.", medium: "Archival Ink on Fine Art Paper", artist: "Rachna Rathi", width: 600, height: 600 },
+  { id: "g6", title: "Old Town Gateway", category: "Pencil Sketch", image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=800", description: "A perspective and architectural pencil sketch demonstrating hatching, cross-hatching, and value gradients.", medium: "Graphite Pencils (2B to 8B)", artist: "Rachna Rathi", width: 800, height: 600 },
+  { id: "g7", title: "Serenity in Clay", category: "Mixed Media", image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=600", description: "A collaged canvas blending handmade textured paper, acrylic modeling paste, and gold leaf gilding.", medium: "Modeling Paste, Gold Leaf & Acrylic on Canvas", artist: "Rachna Rathi", width: 600, height: 600 },
+  { id: "g8", title: "Sunset Waves", category: "Pastels", image: "https://images.unsplash.com/photo-1549887534-1541e9326642?q=80&w=800", description: "A soft pastel seascaping study focusing on the luminous quality of light passing through crashing waves.", medium: "Soft Pastels on Pastelmat", artist: "Rachna Rathi", width: 800, height: 600 },
   { id: "g9", title: "A Study of Plums", category: "Student Work", image: "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=600", description: "A still life charcoal study created by 14-year-old Kabir during his third month in the Teenagers Foundation program.", medium: "Charcoal on Paper", artist: "Kabir Mehta (Age 14)", width: 600, height: 600 },
   { id: "g10", title: "Vase of Sunflowers", category: "Student Work", image: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=600", description: "An expressive impasto acrylic study painted by 9-year-old Diya, exploring brushwork energy.", medium: "Acrylic on Board", artist: "Diya Rao (Age 9)", width: 600, height: 800 },
   { id: "g11", title: "Venetian Gondolas", category: "Student Work", image: "https://images.unsplash.com/photo-1501472312651-726afd116ff1?q=80&w=800", description: "A loose watercolor landscape painted by adult student Sarah, mastering reflections and structural control.", medium: "Watercolor on Paper", artist: "Sarah Jenkins (Adult student)", width: 800, height: 600 }
@@ -424,7 +424,7 @@ export const courses: Course[] = [
       { week: 13, topic: "Refining and re-doing", details: "Reworking weak pieces based on jury feedback." },
       { week: 14, topic: "Digital Portfolio Photography", details: "Lighting, photographing, and cropping artwork for high-resolution uploads." },
       { week: 15, topic: "Interactive Design and Layouts", details: "Arranging artwork digitally in Slider PDF or website formats." },
-      { week: 16, topic: "Mock Admission Test: Object study", details: "2-hour timed sketching test simulating actual exam setups." },
+      { week: 16, topic: "Mock Admission Test: Object study", details: "2-hour timed sketching test simulating/exam settings." },
       { week: 17, topic: "Mock Admission Test: Design problem", details: "Solving and rendering a product or graphic design prompt." },
       { week: 18, topic: "Conceptual Collage & Mixed Media", details: "Assembling mixed media collages." },
       { week: 19, topic: "Typography and Communication", details: "Combining hand lettering and images to create posters." },
@@ -473,7 +473,7 @@ export const pricingPlans: PricingPlan[] = [
     features: [
       "Access to 2 live premium classes per week",
       "Full access to advanced video library & recordings",
-      "1-on-1 monthly video critique with Ananya (15 mins)",
+      "1-on-1 monthly video critique with Rachna (15 mins)",
       "Printed physical certificates upon completion",
       "Access to local exhibitions and annual student show",
       "Priority registration for offline workshops"
@@ -508,7 +508,7 @@ export const testimonials: Testimonial[] = [
     role: "Parent of Diya (Age 9)",
     country: "India",
     rating: 5,
-    text: "Diya's transformation under Ananya's guidance has been incredible. She didn't just learn how to color; she now understands light, values, and composition. The 'Vase of Sunflowers' acrylic piece she painted is framed in our living room! Highly recommended for parents looking for structured, inspiring art education.",
+    text: "Diya's transformation under Rachna's guidance has been incredible. She didn't just learn how to color; she now understands light, values, and composition. The 'Vase of Sunflowers' acrylic piece she painted is framed in our living room! Highly recommended for parents looking for structured, inspiring art education.",
     image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150",
     beforeAfter: {
       before: "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?q=80&w=600",
@@ -521,7 +521,7 @@ export const testimonials: Testimonial[] = [
     role: "Adult Student",
     country: "United States",
     rating: 5,
-    text: "I picked up water brushing at 45, thinking it was too late. Ananya's step-by-step guidance on edge transitions and color values made it so approachable. Her classes are my absolute happy place. The online live stream setup is pristine, making it feel like we are in the same room.",
+    text: "I picked up water brushing at 45, thinking it was too late. Rachna's step-by-step guidance on edge transitions and color values made it so approachable. Her classes are my absolute happy place. The online live stream setup is pristine, making it feel like we are in the same room.",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150",
     beforeAfter: {
       before: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=600",
@@ -534,7 +534,7 @@ export const testimonials: Testimonial[] = [
     role: "Secured Seat at NID",
     country: "India",
     rating: 5,
-    text: "The Portfolio Masterclass was intense and life-changing. Ananya and the mock jury panels taught me to think conceptually. The timed object drawings and portfolio layout reviews were the sole reason I cleared the NID admissions round. The best investment I've made.",
+    text: "The Portfolio Masterclass was intense and life-changing. Rachna and the mock jury panels taught me to think conceptually. The timed object drawings and portfolio layout reviews were the sole reason I cleared the NID admissions round. The best investment I've made.",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150"
   },
   {
@@ -563,7 +563,7 @@ export const faqList: FAQItem[] = [
   },
   {
     question: "Are certificates provided at the end of the course?",
-    answer: "Yes, students who submit at least 80% of class assignments and complete their final project receive an official Certificate of Completion signed by Principal Educator Ananya Sen."
+    answer: "Yes, students who submit at least 80% of class assignments and complete their final project receive an official Certificate of Completion signed by Principal Educator Rachna Rathi."
   },
   {
     question: "Can I cancel my subscription or get a refund?",

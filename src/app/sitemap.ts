@@ -2,10 +2,10 @@ import { MetadataRoute } from "next";
 import { courses } from "@/data/portfolioData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://auraartstudio.com";
+  const baseUrl = "https://arshivartgallery.com";
 
   // Base routes
-  const routes = ["", "/about", "/gallery", "/courses", "/blog", "/contact", "/registration", "/privacy", "/terms", "/refund"].map(
+  const routes = ["", "/about", "/gallery", "/courses", "/contact", "/registration", "/privacy", "/terms", "/refund"].map(
     (route) => ({
       url: `${baseUrl}${route}`,
       lastModified: new Date(),

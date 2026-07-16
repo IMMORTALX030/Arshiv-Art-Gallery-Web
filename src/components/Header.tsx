@@ -35,7 +35,6 @@ export default function Header() {
     { name: "Gallery", href: "/gallery" },
     { name: "Courses", href: "/courses" },
     { name: "About Me", href: "/about" },
-    { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/contact" },
   ];
 
@@ -56,10 +55,10 @@ export default function Header() {
             </div>
             <div>
               <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-brand-charcoal dark:text-brand-charcoal-light">
-                Aura
+                Arshiv
               </span>
               <span className="text-xs block tracking-widest text-brand-sage uppercase font-semibold -mt-1">
-                Art Studio
+                Art Gallery
               </span>
             </div>
           </Link>

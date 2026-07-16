@@ -17,10 +17,10 @@ export default function ConsultationScheduler() {
     {
       id: "whatsapp",
       title: "Chat via WhatsApp",
-      description: "Instantly chat with Ananya to ask quick questions or coordinate timings.",
+      description: "Instantly chat with Rachna to ask quick questions or coordinate timings.",
       icon: MessageSquare,
       ctaText: "Chat on WhatsApp",
-      href: "https://wa.me/919876543210?text=Hi%20Ananya!%20I%20would%20like%20to%20book%20a%20free%20art%20consultation%20for%20my%20child/myself.",
+      href: "https://wa.me/919876543210?text=Hi%20Rachna!%20I%20would%20like%20to%20book%20a%20free%20art%20consultation%20for%20my%20child/myself.",
       color: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20 hover:bg-emerald-500/15",
     },
     {
@@ -29,7 +29,7 @@ export default function ConsultationScheduler() {
       description: "Pick a date and 15-minute slot directly from our booking calendar.",
       icon: Calendar,
       ctaText: "Open Calendar Bookings",
-      href: "https://calendly.com/auraartstudio",
+      href: "https://calendly.com/arshivartgallery",
       color: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20 hover:bg-blue-500/15",
     },
     {
@@ -38,7 +38,7 @@ export default function ConsultationScheduler() {
       description: "Arrange a live face-to-face video consultation to discuss drawing goals.",
       icon: Video,
       ctaText: "Request Meet Invite",
-      href: "mailto:info@auraartstudio.com?subject=Request%20Google%20Meet%20Art%20Consultation&body=Hi%20Aura%20Studio%20team,%20I'd%20like%20to%20request%20a%2015-minute%20Google%20Meet%20session%20to%20select%20the%20right%20art%20course.%20My%20name%20is...",
+      href: "mailto:info@arshivartgallery.com?subject=Request%20Google%20Meet%20Art%20Consultation&body=Hi%20Arshiv%20Gallery%20team,%20I'd%20like%20to%20request%20a%2015-minute%20Google%20Meet%20session%20to%20select%20the%20right%20art%20course.%20My%20name%20is...",
       color: "bg-red-500/10 text-red-600 dark:text-red-400 border-red-500/20 hover:bg-red-500/15",
     },
   ];

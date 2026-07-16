@@ -4,42 +4,42 @@
   --font-serif: var(--font-serif), Georgia, serif;
   --font-sans: var(--font-sans), system-ui, sans-serif;
 
-  --color-brand-cream: #faf8f5;
-  --color-brand-cream-dark: #131211;
+  --color-brand-cream: #fbfbfe;
+  --color-brand-cream-dark: #080711;
   
-  --color-brand-paper: #fefcf9;
-  --color-brand-paper-dark: #1c1a18;
+  --color-brand-paper: #ffffff;
+  --color-brand-paper-dark: #100f22;
   
-  --color-brand-terracotta: #a24e3d;
-  --color-brand-terracotta-hover: #b85e4c;
-  --color-brand-terracotta-light: #f6e6e2;
-  --color-brand-terracotta-dark: #7b372a;
+  --color-brand-terracotta: #ff477e;
+  --color-brand-terracotta-hover: #ff1f60;
+  --color-brand-terracotta-light: #ffeef2;
+  --color-brand-terracotta-dark: #cc003f;
 
-  --color-brand-sage: #4a6b53;
-  --color-brand-sage-hover: #5b7f65;
-  --color-brand-sage-light: #eef3ef;
-  --color-brand-sage-dark: #334d3a;
+  --color-brand-sage: #00b4d8;
+  --color-brand-sage-hover: #0077b6;
+  --color-brand-sage-light: #e0f7fc;
+  --color-brand-sage-dark: #03045e;
 
-  --color-brand-gold: #dda15e;
-  --color-brand-gold-light: #fef5e7;
+  --color-brand-gold: #ffbe0b;
+  --color-brand-gold-light: #fffbeb;
   
-  --color-brand-charcoal: #2c2523;
-  --color-brand-charcoal-light: #8e807c;
-  --color-brand-charcoal-dark: #1b1615;
+  --color-brand-charcoal: #1c1a3b;
+  --color-brand-charcoal-light: #8380ab;
+  --color-brand-charcoal-dark: #05040d;
 }
 
 :root {
-  --background: #faf8f5;
-  --foreground: #2c2523;
-  --card-bg: #fefcf9;
-  --border-color: rgba(44, 37, 35, 0.08);
+  --background: #fbfbfe;
+  --foreground: #1c1a3b;
+  --card-bg: #ffffff;
+  --border-color: rgba(28, 26, 59, 0.08);
 }
 
 .dark {
-  --background: #131211;
-  --foreground: #f5efeb;
-  --card-bg: #1c1a18;
-  --border-color: rgba(245, 239, 235, 0.08);
+  --background: #080711;
+  --foreground: #f5f5fa;
+  --card-bg: #100f22;
+  --border-color: rgba(245, 245, 250, 0.08);
 }
 
 body {
@@ -51,17 +51,17 @@ body {
 
 /* Glassmorphism Styles */
 .glass {
-  background: rgba(254, 252, 249, 0.7);
+  background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(44, 37, 35, 0.06);
+  border: 1px solid rgba(28, 26, 59, 0.06);
 }
 
 .dark .glass {
-  background: rgba(28, 26, 24, 0.7);
+  background: rgba(16, 15, 34, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(245, 239, 235, 0.06);
+  border: 1px solid rgba(245, 245, 250, 0.06);
 }
 
 /* Custom Scrollbar */
@@ -72,14 +72,14 @@ body {
   background: var(--background);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(162, 78, 61, 0.3);
+  background: rgba(255, 71, 126, 0.3);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(162, 78, 61, 0.6);
+  background: rgba(255, 71, 126, 0.6);
 }
 
-/* Artistic Brushstroke Underline Effect */
+/* Artistic Brushstroke Underline Effect (Vibrant Coral Pink) */
 .brushstroke-underline {
   position: relative;
   display: inline-block;
@@ -91,19 +91,19 @@ body {
   bottom: -4px;
   width: 100%;
   height: 6px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0,5 Q20,8 40,3 T80,7 L100,5' stroke='%23a24e3d' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0,5 Q20,8 40,3 T80,7 L100,5' stroke='%23ff477e' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-size: 100% 100%;
   background-repeat: no-repeat;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 /* Canvas Texture Background */
 .canvas-texture {
-  background-image: radial-gradient(rgba(44, 37, 35, 0.03) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(28, 26, 59, 0.03) 1px, transparent 1px);
   background-size: 16px 16px;
 }
 .dark .canvas-texture {
-  background-image: radial-gradient(rgba(245, 239, 235, 0.02) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(245, 245, 250, 0.02) 1px, transparent 1px);
   background-size: 16px 16px;
 }
 
@@ -117,7 +117,7 @@ body {
   width: 180px;
   height: 180px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(162, 78, 61, 0.1) 0%, rgba(221, 161, 94, 0.05) 50%, rgba(254, 252, 249, 0) 70%);
+  background: radial-gradient(circle, rgba(255, 71, 126, 0.1) 0%, rgba(0, 180, 216, 0.05) 50%, rgba(255, 255, 255, 0) 70%);
   filter: blur(20px);
   z-index: -1;
   pointer-events: none;
