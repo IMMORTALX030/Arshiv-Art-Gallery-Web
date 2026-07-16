@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+
+  --color-brand-cream: #faf8f5;
+  --color-brand-cream-dark: #131211;
+  
+  --color-brand-paper: #fefcf9;
+  --color-brand-paper-dark: #1c1a18;
+  
+  --color-brand-terracotta: #a24e3d;
+  --color-brand-terracotta-hover: #b85e4c;
+  --color-brand-terracotta-light: #f6e6e2;
+  --color-brand-terracotta-dark: #7b372a;
+
+  --color-brand-sage: #4a6b53;
+  --color-brand-sage-hover: #5b7f65;
+  --color-brand-sage-light: #eef3ef;
+  --color-brand-sage-dark: #334d3a;
+
+  --color-brand-gold: #dda15e;
+  --color-brand-gold-light: #fef5e7;
+  
+  --color-brand-charcoal: #2c2523;
+  --color-brand-charcoal-light: #8e807c;
+  --color-brand-charcoal-dark: #1b1615;
+}
+
+:root {
+  --background: #faf8f5;
+  --foreground: #2c2523;
+  --card-bg: #fefcf9;
+  --border-color: rgba(44, 37, 35, 0.08);
+}
+
+.dark {
+  --background: #131211;
+  --foreground: #f5efeb;
+  --card-bg: #1c1a18;
+  --border-color: rgba(245, 239, 235, 0.08);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Styles */
+.glass {
+  background: rgba(254, 252, 249, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(44, 37, 35, 0.06);
+}
+
+.dark .glass {
+  background: rgba(28, 26, 24, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 239, 235, 0.06);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(162, 78, 61, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(162, 78, 61, 0.6);
+}
+
+/* Artistic Brushstroke Underline Effect */
+.brushstroke-underline {
+  position: relative;
+  display: inline-block;
+}
+.brushstroke-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 6px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0,5 Q20,8 40,3 T80,7 L100,5' stroke='%23a24e3d' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  opacity: 0.7;
+}
+
+/* Canvas Texture Background */
+.canvas-texture {
+  background-image: radial-gradient(rgba(44, 37, 35, 0.03) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.dark .canvas-texture {
+  background-image: radial-gradient(rgba(245, 239, 235, 0.02) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Watercolor Blotch Effect (Pure SVG CSS) */
+.watercolor-blotch {
+  position: relative;
+}
+.watercolor-blotch::before {
+  content: '';
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(162, 78, 61, 0.1) 0%, rgba(221, 161, 94, 0.05) 50%, rgba(254, 252, 249, 0) 70%);
+  filter: blur(20px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Masonry Column Layout Classes */
+.masonry-grid {
+  display: flex;
+  margin-left: -16px;
+  width: auto;
+}
+.masonry-col {
+  padding-left: 16px;
+  background-clip: padding-box;
+}
